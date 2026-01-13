@@ -1,0 +1,20 @@
+# Dépendances Python pour l'entraînement du modèle CNN
+# Installation: pip install -r requirements.txt
+
+# TensorFlow
+tensorflow>=2.12.0
+
+# Traitement d'images
+Pillow>=9.0.0
+opencv-python>=4.5.0
+
+# Visualisation
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Machine Learning utils
+scikit-learn>=1.0.0
+numpy>=1.21.0
+
+# Utilitaires
+tqdm>=4.62.0
